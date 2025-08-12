@@ -1,4 +1,17 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI-Enabled Travel Planner
+
+This project implements the full-stack AI-Enabled Travel Planner as described in the [ai_travel_planner_spec.md](../ai_travel_planner_spec.md). Please refer to that file for all requirements, architecture, and implementation details.
+
+## Tech Stack
+
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- NextAuth.js (Google)
+- Prisma ORM
+- PostgreSQL
+- OpenAI, Mapbox, OpenWeather APIs
 
 ## Getting Started
 
@@ -34,3 +47,11 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Folder Structure
+
+See the spec for the required structure and features.
+
+---
+
+MIT License.

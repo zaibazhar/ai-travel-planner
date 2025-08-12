@@ -1,0 +1,75 @@
+:root {
+  --color-primary: #2563eb;
+  --color-primary-dark: #1e40af;
+  --color-accent: #fbbf24;
+  --color-bg: #f9fafb;
+  --color-bg-dark: #18181b;
+  --color-surface: #fff;
+  --color-surface-dark: #23232b;
+  --color-border: #e5e7eb;
+  --color-border-dark: #2d2d36;
+  --color-text: #18181b;
+  --color-text-dark: #f3f4f6;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  transition: background 0.2s, color 0.2s;
+}
+
+.dark body {
+  background: var(--color-bg-dark);
+  color: var(--color-text-dark);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.04);
+  padding: 2rem;
+  transition: background 0.2s, border 0.2s;
+}
+
+.dark .card {
+  background: var(--color-surface-dark);
+  border: 1px solid var(--color-border-dark);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+}
+
+.btn-accent {
+  background: var(--color-accent);
+  color: #18181b;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+input, textarea {
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  transition: background 0.2s, color 0.2s;
+}
+
+.dark input, .dark textarea {
+  background: var(--color-surface-dark);
+  color: var(--color-text-dark);
+  border: 1px solid var(--color-border-dark);
+}
